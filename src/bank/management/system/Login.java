@@ -121,7 +121,7 @@ public class Login extends JFrame implements ActionListener {
 				 Connn c = new Connn();
 	             String cardno = textField.getText();
 	             String pin = passwordField.getText();
-	             String q = "select * from login where card_number = '"+cardno+"' and  pin = '"+pin+"'";
+	             String q = "select * from login where cardNumber = '"+cardno+"' and  pin = '"+pin+"'";
 	             ResultSet resultSet = c.statement.executeQuery(q);
 	             if (resultSet.next()){
 	                 setVisible(false);
